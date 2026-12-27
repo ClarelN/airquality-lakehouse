@@ -1,0 +1,6 @@
+station_key,setting,parameter,hour_local,date_local,value_avg,baseline_mean,z_score
+openaq-2178,outdoor,co,2024-01-03T20:00:00.000Z,2024-01-03,1.146,0.382,3.05
+openaq-2178,outdoor,pm10,2024-01-03T07:00:00.000Z,2024-01-03,61.0,18.418,3.38
+personal-douala-res-01,indoor,hcho,2026-04-27T23:00:00.000Z,2026-04-27,0.018,0.016,3.13
+personal-douala-res-01,indoor,hcho,2026-04-28T06:00:00.000Z,2026-04-28,0.021,0.016,7.24
+personal-douala-res-01,indoor,tvoc,2026-04-28T06:00:00.000Z,2026-04-28,0.051,0.015,17.69

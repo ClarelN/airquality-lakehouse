@@ -1,0 +1,7 @@
+country_code,country_name,city,city_key,parameter,year_month,monthly_mean,p95_daily_mean,n_valid_days,n_stations,pct_days_above_who,rank_most_polluted
+??,Inconnu,Inconnue,inconnue-??,co,2024-01,0.42,0.56,2,1,0.0,1
+??,Inconnu,Inconnue,inconnue-??,no2,2024-01,38.77,50.61,3,1,66.7,1
+??,Inconnu,Inconnue,inconnue-??,o3,2024-01,34.43,49.16,3,1,,1
+??,Inconnu,Inconnue,inconnue-??,pm10,2024-01,19.61,25.92,3,1,0.0,1
+??,Inconnu,Inconnue,inconnue-??,pm25,2024-01,8.86,14.73,3,1,0.0,1
+??,Inconnu,Inconnue,inconnue-??,so2,2024-01,0.0,0.0,3,1,0.0,1

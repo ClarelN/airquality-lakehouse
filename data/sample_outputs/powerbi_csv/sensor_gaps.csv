@@ -1,0 +1,7 @@
+station_key,gap_start,gap_end,gap_minutes,missing_points_est
+personal-douala-res-01,2026-04-24T23:59:11.000Z,2026-04-25T00:10:11.000Z,11.0,10
+personal-douala-res-01,2026-04-25T07:33:14.000Z,2026-04-25T18:14:23.000Z,641.2,640
+personal-douala-res-01,2026-04-25T23:29:25.000Z,2026-04-26T07:26:28.000Z,477.1,476
+personal-douala-res-01,2026-04-26T07:27:28.000Z,2026-04-26T07:31:40.000Z,4.2,3
+personal-douala-res-01,2026-04-28T07:06:08.000Z,2026-05-01T00:00:02.000Z,3893.9,3892
+personal-douala-res-01,2026-05-01T07:47:04.000Z,2026-05-01T08:22:00.000Z,34.9,33

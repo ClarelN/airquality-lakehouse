@@ -1,0 +1,9 @@
+station_key,date_local,parameter,mean_indoor,mean_outdoor,n_minutes_indoor,n_minutes_outdoor,ratio_ie,interpretation
+personal-douala-res-01,2026-04-25,hcho,0.016,0.016,444,316,0.975,Équilibré
+personal-douala-res-01,2026-04-25,tvoc,0.015,0.016,444,316,0.935,Équilibré
+personal-douala-res-01,2026-04-26,pm25,20.089,19.67,508,480,1.021,Équilibré
+personal-douala-res-01,2026-04-25,pm10,42.769,12.833,444,316,3.333,Intérieur > Extérieur
+personal-douala-res-01,2026-04-25,pm25,25.051,7.475,444,316,3.351,Intérieur > Extérieur
+personal-douala-res-01,2026-04-26,hcho,0.015,0.016,508,480,0.975,Équilibré
+personal-douala-res-01,2026-04-26,pm10,34.371,33.762,508,480,1.018,Équilibré
+personal-douala-res-01,2026-04-26,tvoc,0.014,0.015,508,480,0.97,Équilibré

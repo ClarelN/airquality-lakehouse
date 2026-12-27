@@ -1,0 +1,6 @@
+# Versions alignées sur le runtime serverless Databricks (Spark 4.x)
+pyspark==4.0.1
+delta-spark==4.0.0
+pandas>=2.2
+pytest>=8.0
+ruff>=0.6

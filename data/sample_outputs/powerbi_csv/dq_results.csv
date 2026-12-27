@@ -1,0 +1,23 @@
+run_id,checked_at,table_name,check_name,severity,passed,observed,threshold,details
+5a9339b30f85,2026-12-09T20:47:28.350Z,aq_silver.openaq_quarantine,unreadable_rows<=1%,warn,true,0.0,0.01,0/541 (0.00%)
+5a9339b30f85,2026-12-09T20:47:28.718Z,aq_gold.fact_hourly,unique:station_key+setting+parameter+hour_local,error,true,0.0,0.0,0 clés dupliquées
+5a9339b30f85,2026-12-09T20:47:29.019Z,aq_gold.fact_hourly,"completeness_in_[0,1]",error,true,0.0,0.0,0 lignes vérifient « completeness < 0 OR completeness > 1 »
+5a9339b30f85,2026-12-09T20:47:29.344Z,aq_gold.fact_daily,min<=mean<=max,error,true,0.0,0.0,0 lignes vérifient « daily_min > daily_mean OR daily_mean > daily_max »
+5a9339b30f85,2026-12-09T20:47:29.680Z,aq_gold.fact_daily,who_flag_only_on_valid_days,error,true,0.0,0.0,0 lignes vérifient « exceeds_who_24h IS NOT NULL AND NOT is_valid_day »
+5a9339b30f85,2026-12-09T20:47:30.706Z,aq_gold.fact_daily,fk:station_key,error,true,0.0,0.0,0 clés orphelines
+5a9339b30f85,2026-12-09T20:47:30.980Z,aq_gold.fact_daily,"aqi_in_[0,500]",error,true,0.0,0.0,0 lignes vérifient « aqi < 0 OR aqi > 500 »
+5a9339b30f85,2026-12-09T20:47:31.727Z,aq_gold.dim_date,unique:date,error,true,0.0,0.0,0 clés dupliquées
+5a9339b30f85,2026-12-09T20:47:32.008Z,aq_gold.douala_pollution_episodes,episode_duration_positive,error,true,0.0,0.0,0 lignes vérifient « duration_min <= 0 OR end_local < start_local »
+5a9339b30f85,2026-12-09T20:47:32.295Z,aq_gold.dim_station,unique:station_key,error,true,0.0,0.0,0 clés dupliquées
+5a9339b30f85,2026-12-09T20:47:32.572Z,aq_silver.measurements,freshness,warn,false,222.0,30.0,dernière donnée : 2026-05-01 17:24 (222 j)
+5a9339b30f85,2026-12-09T20:47:23.848Z,aq_silver.measurements,not_empty,error,true,23617.0,1.0,23617 lignes
+5a9339b30f85,2026-12-09T20:47:24.620Z,aq_silver.measurements,no_nulls:station_key,error,true,0.0,0.0,0 valeurs nulles
+5a9339b30f85,2026-12-09T20:47:24.620Z,aq_silver.measurements,no_nulls:ts_utc,error,true,0.0,0.0,0 valeurs nulles
+5a9339b30f85,2026-12-09T20:47:24.620Z,aq_silver.measurements,no_nulls:parameter,error,true,0.0,0.0,0 valeurs nulles
+5a9339b30f85,2026-12-09T20:47:24.620Z,aq_silver.measurements,no_nulls:value,error,true,0.0,0.0,0 valeurs nulles
+5a9339b30f85,2026-12-09T20:47:24.620Z,aq_silver.measurements,no_nulls:date_local,error,true,0.0,0.0,0 valeurs nulles
+5a9339b30f85,2026-12-09T20:47:25.043Z,aq_silver.measurements,unique:station_key+ts_utc+parameter,error,true,0.0,0.0,0 clés dupliquées
+5a9339b30f85,2026-12-09T20:47:25.644Z,aq_silver.measurements,ok_values_within_physical_bounds,error,true,0.0,0.0,0 valeurs incohérentes
+5a9339b30f85,2026-12-09T20:47:26.203Z,aq_silver.measurements,share_flagged_rows<=5%,warn,true,0.0,0.05,0/23617 lignes (0.00%)
+5a9339b30f85,2026-12-09T20:47:26.786Z,aq_silver.measurements,share_unknown_setting<=20%,warn,false,0.3628,0.2,8568/23617 lignes (36.28%)
+5a9339b30f85,2026-12-09T20:47:27.219Z,aq_silver.douala_measurements,no_ts_before_2026_after_clock_fix,error,true,0.0,0.0,0 lignes vérifient « year(ts_local) < 2026 »

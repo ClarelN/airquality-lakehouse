@@ -1,0 +1,15 @@
+sensor_id,start_local,end_local,setting,note
+douala-res-01,2026-04-24 00:00:00,2026-04-25 00:10:00,indoor,Nuit du 24 avril - interieur
+douala-res-01,2026-04-25 00:10:00,2026-04-25 07:34:00,indoor,25 avril - bloc 6h interieur
+douala-res-01,2026-04-25 07:34:00,2026-04-25 18:00:00,transition,25 avril - deplacement du capteur (exclu des analyses)
+douala-res-01,2026-04-25 18:00:00,2026-04-26 00:00:00,outdoor,25 avril - bloc 6h exterieur
+douala-res-01,2026-04-26 00:00:00,2026-04-26 07:26:00,transition,26 avril - avant protocole (exclu)
+douala-res-01,2026-04-26 07:26:00,2026-04-26 09:42:00,indoor,26 avril - surplus initial interieur
+douala-res-01,2026-04-26 09:42:00,2026-04-26 11:42:00,outdoor,26 avril - alternance 2h
+douala-res-01,2026-04-26 11:42:00,2026-04-26 13:42:00,indoor,26 avril - alternance 2h
+douala-res-01,2026-04-26 13:42:00,2026-04-26 15:42:00,outdoor,26 avril - alternance 2h
+douala-res-01,2026-04-26 15:42:00,2026-04-26 17:42:00,indoor,26 avril - alternance 2h
+douala-res-01,2026-04-26 17:42:00,2026-04-26 19:42:00,outdoor,26 avril - alternance 2h
+douala-res-01,2026-04-26 19:42:00,2026-04-26 21:42:00,indoor,26 avril - alternance 2h
+douala-res-01,2026-04-26 21:42:00,2026-04-26 23:42:00,outdoor,26 avril - alternance 2h
+douala-res-01,2026-04-26 23:42:00,2026-04-29 00:00:00,indoor,26 (fin) au 28 avril - interieur

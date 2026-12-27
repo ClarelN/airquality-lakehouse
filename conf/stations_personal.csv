@@ -1,0 +1,2 @@
+sensor_id,station_name,city,country_code,country_name,latitude,longitude,provider,sensor_model,timezone
+douala-res-01,Residence Clarel (capteur personnel),Douala,CM,Cameroon,4.0511,9.7679,Capteur personnel,Capteur low-cost PM/HCHO/TVOC,Africa/Douala

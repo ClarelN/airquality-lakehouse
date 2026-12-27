@@ -1,0 +1,14 @@
+parameter,label_fr,unit,who_24h,who_annual,has_aqi
+co,Monoxyde de carbone CO,mg/m³,4.0,,false
+hcho,Formaldéhyde HCHO,mg/m³,,,false
+tvoc,COV totaux (TVOC),mg/m³,,,false
+temperature,Température,°C,,,false
+humidity,Humidité relative,%,,,false
+particles,Comptage de particules,particules/L,,,false
+aqi_device,AQI affiché par le capteur,indice,,,false
+pm25,Particules fines PM2.5,µg/m³,15.0,5.0,true
+pm10,Particules PM10,µg/m³,45.0,15.0,true
+pm1,Particules PM1,µg/m³,,,false
+no2,Dioxyde d'azote NO₂,µg/m³,25.0,10.0,false
+o3,Ozone O₃,µg/m³,,,false
+so2,Dioxyde de soufre SO₂,µg/m³,40.0,,false

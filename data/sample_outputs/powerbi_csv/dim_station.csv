@@ -1,0 +1,3 @@
+station_key,source,source_id,station_name,city,country_code,country_name,latitude,longitude,provider,is_reference_monitor,timezone,city_key
+openaq-2178,openaq,2178,OpenAQ 2178,Inconnue,??,Inconnu,35.1353,-106.584702,OpenAQ,,,inconnue-??
+personal-douala-res-01,personal_sensor,douala-res-01,Residence Clarel (capteur personnel),Douala,CM,Cameroon,4.0511,9.7679,Capteur personnel,false,Africa/Douala,douala-cm

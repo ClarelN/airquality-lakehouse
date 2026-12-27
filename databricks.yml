@@ -1,0 +1,54 @@
+# Databricks Asset Bundle : déploie et planifie le pipeline en une commande
+#   databricks bundle validate
+#   databricks bundle deploy
+#   databricks bundle run aq_lakehouse_pipeline
+bundle:
+  name: aq-lakehouse
+
+variables:
+  catalog:
+    description: Catalogue Unity Catalog (Free Edition = "workspace")
+    default: workspace
+
+resources:
+  jobs:
+    aq_lakehouse_pipeline:
+      name: aq-lakehouse-pipeline
+      description: Lakehouse qualité de l'air (Douala + OpenAQ Afrique) - bronze, silver, gold, qualité, export
+      max_concurrent_runs: 1
+      schedule:
+        quartz_cron_expression: "0 0 6 * * ?"   # tous les jours à 6 h (heure de Douala)
+        timezone_id: Africa/Douala
+        pause_status: PAUSED                   # à activer quand les sources sont alimentées
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+      email_notifications:
+        on_failure: []                          # ajoutez votre e-mail ici
+      tasks:
+        - task_key: bronze
+          notebook_task:
+            notebook_path: ./notebooks/02_bronze.py
+        - task_key: silver
+          depends_on: [{ task_key: bronze }]
+          notebook_task:
+            notebook_path: ./notebooks/03_silver.py
+        - task_key: gold
+          depends_on: [{ task_key: silver }]
+          notebook_task:
+            notebook_path: ./notebooks/04_gold.py
+        - task_key: quality
+          depends_on: [{ task_key: gold }]
+          notebook_task:
+            notebook_path: ./notebooks/05_quality_checks.py
+        - task_key: export_powerbi
+          depends_on: [{ task_key: quality }]
+          notebook_task:
+            notebook_path: ./notebooks/06_export_powerbi.py
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://VOTRE-WORKSPACE.cloud.databricks.com   # à remplacer (URL de votre espace)
